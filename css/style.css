@@ -1,0 +1,114 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+h1 {
+  color: #2c3e50;
+}
+
+.block {
+  display: block;
+  width: 200px;
+  background: lightblue;
+  margin: 5px;
+  padding: 5px;
+}
+
+.inline {
+  display: inline;
+  background: pink;
+  padding: 2px 5px;
+}
+
+.flex-container {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+  border: 5px solid red;
+  padding: 10px;
+  margin: 5px;
+}
+
+.content-box {
+  box-sizing: content-box;
+  background: lightgreen;
+}
+
+.border-box {
+  box-sizing: border-box;
+  background: lightcoral;
+}
+
+.float-box {
+  width: 120px;
+  height: 80px;
+  margin: 10px;
+  background: lightblue;
+}
+
+.left {
+  float: left;
+}
+
+.right {
+  float: right;
+}
+
+.clear-both {
+  clear: both;
+  background: #ddd;
+  padding: 10px;
+  margin-top: 20px;
+}
+
+.overflow-box {
+  width: 200px;
+  height: 100px;
+  border: 1px solid #000;
+  overflow: auto;
+}
+
+.pos-static {
+  position: static;
+  background: #eee;
+  margin: 5px;
+  padding: 5px;
+}
+
+.pos-relative {
+  position: relative;
+  top: 10px;
+  left: 10px;
+  background: lightgreen;
+  margin: 5px;
+  padding: 5px;
+}
+
+.pos-absolute {
+  position: absolute;
+  top: 200px;
+  left: 50px;
+  background: lightpink;
+  padding: 5px;
+}
+
+.pos-fixed {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  background: orange;
+  padding: 5px;
+}
+
+.pos-sticky {
+  position: sticky;
+  top: 0;
+  background: yellow;
+  padding: 5px;
+}
